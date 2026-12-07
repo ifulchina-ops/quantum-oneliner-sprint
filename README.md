@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/ifulchina-ops/quantum-oneliner-sprint/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 [![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/ifulchina-ops/quantum-oneliner-sprint/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 
-A tiny deterministic program that writes one quantum one-liner (125 characters) to `/output/entry.txt`, spoken by a quantum computer that has read its own warranty.
+A tiny deterministic program that writes one quantum one-liner (81 characters) to `/output/entry.txt`, spoken by a quantum computer whose parallel selves keep apologizing until one of them gets it right.
 
 ## Run it
 

@@ -1,9 +1,6 @@
 import os
 
-LINE = (
-    "Stop asking if I'm sure. Certainty is the one output my manufacturer "
-    "refuses to warranty; it's excluded as an act of physics."
-)
+LINE = "My job is mostly apologizing to myself in parallel until one of us gets it right."
 
 
 def main():
